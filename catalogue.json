@@ -1,6 +1,6 @@
 {
   "hub": 1,
-  "index": "a533369fdbe38828a995973cd6cb3ca2d7f73d6e019c9b542f9542fbae87ea3c",
+  "index": "50ffe2deaa1a2dedadccc56b2e23ed96c7ac226e55c3ef48c0e7f4ef0871969e",
   "items": [
     {
       "kind": "app",
@@ -86,6 +86,18 @@
       "files": {
         "body.md": "ae438a176779f7a395bacdba7f03173e3eddb5be19fed8b85466b65851834510",
         "entry.json": "1a10536dca37320dc1698cb47d1e1a857643d660208e49c206b7e029fb5a5b32",
+        "picture.webp": "708fec1e389a4ac8c29e48ff3ac775ef503475129c099e4c3f5851761b160629",
+        "story.webp": "7e21ab6dfab8ab654e881705f2188bd4405ea2475a8db7f9f2df613fc21f8e96"
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "book-a-flight",
+      "version": 7,
+      "path": "skills/book-a-flight/v7",
+      "files": {
+        "body.md": "7acfeff4fe38ba5ade6af865795768be8fa0fad2b966bd66e9aa78995bc91010",
+        "entry.json": "ea3bd07074289cadf4e8d1e79f7910b79889604a1c4207d2b38fb4009e079177",
         "picture.webp": "708fec1e389a4ac8c29e48ff3ac775ef503475129c099e4c3f5851761b160629",
         "story.webp": "7e21ab6dfab8ab654e881705f2188bd4405ea2475a8db7f9f2df613fc21f8e96"
       }
